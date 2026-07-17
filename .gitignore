@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+# Note: logs/ is intentionally NOT ignored — the assignment requires
+# submitting log files from a real MARKET and LIMIT order.
+ubenv/
