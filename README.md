@@ -177,10 +177,10 @@ see naming convention.)
 
 | Order type | Screenshot |
 |---|---|
-| MARKET order (terminal output) | ![Market order terminal output](screenshots/market_order_terminal.png) |
-| LIMIT order (terminal output) | ![Limit order terminal output](screenshots/limit_order_terminal.png) |
-| `logs/trading_bot.log` contents | ![Log file contents](screenshots/log_file.png) |
-| Binance Demo Trading order history *(optional)* | ![Binance order history](screenshots/binance_order_history.png) |
+| MARKET order (terminal output) | ![Market order terminal output](Image/sell.png) |
+| LIMIT order (terminal output) | ![Limit order terminal output](Image/limit.png) |
+| `logs/trading_bot.log` contents | ![Log file contents](Image/log_file.png) |
+| Binance Demo Trading order history | ![Binance order history](Image/binance_history.png) |
 
 > To add these: create a `screenshots/` folder in the repo root, drop your
 > PNGs in with the filenames above (or update the paths here to match
