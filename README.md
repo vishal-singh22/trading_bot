@@ -143,7 +143,52 @@ python test_validators.py
   (params, minus the signature), every raw response, and any errors —
   rotates at 2 MB, keeps 5 backups.
 
-## 4. Assumptions
+## 4. Sample run (real Demo Trading output)
+
+Actual output from this project against Binance Futures Demo Trading:
+
+```
+--- Order Request Summary ---
+  symbol    : BTCUSDT
+  side      : BUY
+  type      : MARKET
+  quantity  : 0.01
+------------------------------
+
+--- Order Response ---
+  orderId     : 22264834241
+  status      : NEW
+  executedQty : 0.0000
+  avgPrice    : None
+-----------------------
+
+✅ SUCCESS: MARKET BUY order for 0.01 BTCUSDT placed.
+```
+
+Corresponding log line:
+```
+2026-07-17 07:30:49 | INFO | trading_bot.client | Order placed: orderId=22264834241 status=NEW executedQty=0.0000
+```
+
+### Screenshots
+Screenshots of both order runs live in `screenshots/` and are embedded
+below for quick review. (Add your own PNG files here before submitting —
+see naming convention.)
+
+| Order type | Screenshot |
+|---|---|
+| MARKET order (terminal output) | ![Market order terminal output](screenshots/market_order_terminal.png) |
+| LIMIT order (terminal output) | ![Limit order terminal output](screenshots/limit_order_terminal.png) |
+| `logs/trading_bot.log` contents | ![Log file contents](screenshots/log_file.png) |
+| Binance Demo Trading order history *(optional)* | ![Binance order history](screenshots/binance_order_history.png) |
+
+> To add these: create a `screenshots/` folder in the repo root, drop your
+> PNGs in with the filenames above (or update the paths here to match
+> whatever you name them), then `git add screenshots/` before committing.
+> The actual `logs/trading_bot.log` file should also be committed directly
+> alongside these — it's the primary evidence, screenshots are supporting.
+
+## 5. Assumptions
 
 - **Base URL**: the assignment brief specifies `https://testnet.binancefuture.com`,
   but Binance has since migrated Futures Testnet into "Demo Trading" under
@@ -163,7 +208,7 @@ python test_validators.py
 - Quantity/price precision (tick size / lot size) is left to Binance to
   reject if invalid — the app does not pre-round to each symbol's filters.
 
-## 5. Bonus ideas (not implemented by default)
+## 6. Bonus ideas (not implemented by default)
 The structure makes it straightforward to add:
 - A `STOP` order type in `client.py`/`validators.py` (Binance Futures
   supports `STOP` and `STOP_MARKET` types the same way as MARKET/LIMIT).
