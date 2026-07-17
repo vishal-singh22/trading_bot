@@ -179,7 +179,7 @@ see naming convention.)
 |---|---|
 | MARKET order (terminal output) | ![Market order terminal output](Image/sell.png) |
 | LIMIT order (terminal output) | ![Limit order terminal output](Image/limit.png) |
-| `logs/trading_bot.log` contents | ![Log file contents](Image/log_file.png) |
+| `logs/trading_bot.log` contents | ![Log file contents](Image/logs.png) |
 | Binance Demo Trading order history | ![Binance order history](Image/binance_history.png) |
 
 > To add these: create a `screenshots/` folder in the repo root, drop your
